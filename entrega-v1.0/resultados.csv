@@ -1,0 +1,11 @@
+id,entrada,esperado,obtenido,correcto,duracion_ms
+"caso-01","{""cliente"":""Laura Méndez"",""servicio"":""Consulta General"",""fecha"":""2026-11-29"",""hora"":""10:30""}","","","true","0.195400"
+"caso-02","{""cliente"":""   "",""servicio"":""Consulta General"",""fecha"":""2026-11-29"",""hora"":""10:30""}","Ingresa el nombre del cliente.","Ingresa el nombre del cliente.","true","0.001100"
+"caso-03","{""cliente"":""A"",""servicio"":""Consulta General"",""fecha"":""2026-11-29"",""hora"":""10:30""}","El nombre debe contener al menos 2 caracteres.","El nombre debe contener al menos 2 caracteres.","true","0.001000"
+"caso-04","{""cliente"":""Laura Méndez"",""servicio"":""Masajes"",""fecha"":""2026-11-29"",""hora"":""10:30""}","Selecciona un servicio válido.","Selecciona un servicio válido.","true","0.020400"
+"caso-05","{""cliente"":""Laura Méndez"",""servicio"":""Consulta General"",""fecha"":""2026-02-30"",""hora"":""10:30""}","Ingresa una fecha válida.","Ingresa una fecha válida.","true","0.024500"
+"caso-06","{""cliente"":""Laura Méndez"",""servicio"":""Consulta General"",""fecha"":""2026-11-27"",""hora"":""10:30""}","No puedes registrar citas en fechas anteriores.","No puedes registrar citas en fechas anteriores.","true","0.004500"
+"caso-07","{""cliente"":""Laura Méndez"",""servicio"":""Consulta General"",""fecha"":""2026-11-29"",""hora"":""25:00""}","Ingresa una hora válida.","Ingresa una hora válida.","true","0.011500"
+"caso-08","{""cliente"":""Al"",""servicio"":""Consulta General"",""fecha"":""2026-11-29"",""hora"":""10:30""}","","","true","0.003000"
+"caso-09","{""cliente"":""Laura Méndez"",""servicio"":""Asesoría"",""fecha"":""2026-11-29"",""hora"":""10:30""}","","","true","0.002700"
+"caso-10","{""cliente"":""Laura Méndez"",""servicio"":""Consulta General"",""fecha"":""2026-11-29"",""hora"":""23:59""}","","","true","0.018600"
