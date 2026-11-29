@@ -17,7 +17,7 @@ const citaValida = {
 test('Debe aceptar una cita con todos los datos correctos', () => {
   const resultado = validarCita(citaValida, fechaMinima);
 
-  assert.equal(resultado, 'ERROR CONTROLADO');
+  assert.equal(resultado, '');
 });
 
 // PRUEBA 2: Dato inválido
