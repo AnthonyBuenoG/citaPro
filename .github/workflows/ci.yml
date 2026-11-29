@@ -37,3 +37,17 @@ jobs:
 
       - name: Ejecutar pruebas automatizadas
         run: npm test
+
+      - name: Ejecutar monitoreo de diez casos
+        working-directory: entrega-v1.0
+        run: node monitoreo.js
+
+      - name: Crear paquete de entrega
+        run: zip -r CitaPro-v1.0.zip entrega-v1.0
+
+      - name: Conservar paquete descargable
+        uses: actions/upload-artifact@v4
+        with:
+          name: entrega-v1.0
+          path: CitaPro-v1.0.zip
+          if-no-files-found: error
